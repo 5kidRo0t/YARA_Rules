@@ -10,24 +10,34 @@
 
 ### 🧠 Repository Philosophy
 
-This repository contains YARA rules created after static and dynamic analysis of **real malware samples**.  
-These rules are **not** meant to detect entire malware families, but to **identify specific samples** with unique patterns or behaviors.
+This repository contains YARA rules developed through the analysis of **real malware samples**.
 
-> 🕵️ “Not generic. Surgical.”
+The primary objective is **precise malware sample identification**, rather than generic malware family detection.
+
+New rules rely on SHA-256 hash verification and exact file size matching to ensure deterministic identification and minimize false positives.
 
 ---
 
 ### 💣 Rule Types Included
 
-- **📌 Specific Malware Samples**  
-  Sharp detection of individual artifacts.  
-  Ideal for forensics, reverse engineering, and precise hunting.
+- **📌 Exact Malware Sample Identification**
+  - SHA-256 hash verification.
+  - Exact file size matching.
+  - Sample-specific metadata.
+  - Deterministic identification of known malicious artifacts.
 
-- **🛡 Anti-Analysis Techniques** *(coming soon)*  
-  - Anti-Debugging  
-  - Anti-Virtualization  
-  - Anti-Disassembly  
-  - Sandbox Evasion
+- **🔍 Legacy Pattern-Based Rules**
+  - Detection based on characteristic strings and patterns extracted from previously analyzed malware samples.
+
+---
+
+### ⚠️ Detection Scope
+
+This repository is intended for malware research, digital forensics, reverse engineering, and threat intelligence.
+
+Hash-based rules identify specific, previously analyzed malware samples. Modified binaries, new variants, or repacked versions may not be detected.
+
+The goal is **precision over detection coverage**.
 
 ---
 
